@@ -1,0 +1,20 @@
+paths:
+  /sobreviventes:
+    post:
+      summary: Escorar sobrevivência
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                id:
+                  type: integer
+                features:
+                  type: array
+                  items:
+                    type: number
+      responses:
+        '200':
+          description: Probabilidade de sobrevivência
